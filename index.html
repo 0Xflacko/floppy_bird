@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floppy Bird - Crash Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="title">FLOPPY BIRD</div>
+      <div class="balance">BALANCE: <span id="balance">1000</span></div>
+    </header>
+
+    <div class="game-shell">
+      <div class="game-frame">
+        <canvas id="gameCanvas" width="360" height="480" aria-label="Floppy Bird game canvas"></canvas>
+        <div class="hud">
+          <div class="hud-row">
+            <div class="hud-label">MULTIPLIER</div>
+            <div class="hud-value" id="multiplier">x1.00</div>
+          </div>
+          <div class="hud-row">
+            <div class="hud-label">PAYOUT</div>
+            <div class="hud-value" id="payout">0.00</div>
+          </div>
+          <div class="status" id="statusText">GET READY</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="wager">
+          <label for="wagerInput">WAGER</label>
+          <input id="wagerInput" type="number" min="1" step="1" value="10" />
+        </div>
+        <button id="betButton" class="btn bet">BET</button>
+        <button id="cashoutButton" class="btn cashout" disabled>CASH OUT</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
